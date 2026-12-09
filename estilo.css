@@ -61,6 +61,7 @@ body {
 .tabela-servicos .categoria {
     background-color: #e6ddd0;
     color: #60442b;
+    border: 1px solid #cfc5b7;
 }
 
 .servico-destaque {
