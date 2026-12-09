@@ -77,3 +77,11 @@ body {
     color: #ffffff;
     text-align: center;
 }
+
+.rodape p {
+    margin: 4px 0;
+}
+
+.endereco {
+    font-size: 14px;
+}
